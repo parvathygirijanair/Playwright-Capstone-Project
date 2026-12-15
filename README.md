@@ -3,7 +3,6 @@
 ## GitHub Repository
 **Repository URL:** https://github.com/parvathygirijanair/Playwright-Capstone-Project
 
-
 ## Project Overview
 
 This project is an end-to-end UI automation framework developed using Playwright with JavaScript and the Page Object Model (POM) design pattern.
