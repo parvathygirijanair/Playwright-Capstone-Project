@@ -1,0 +1,53 @@
+Admin login successful
+
+Statistics page opened successfully
+Page Title: Statistics
+
+Top 10 Best Selling Categories:
+[
+  'Drill\t$5143.79',
+  'Workbench\t$4036.12',
+  'Sander\t$2956.61',
+  'Safety Gear\t$2416.35',
+  'Storage Solutions\t$2372.41',
+  'Hammer\t$1530.29',
+  'Pliers\t$1418.70',
+  'Saw\t$1363.23',
+  'Chisels\t$1075.84',
+  'Wrench\t$936.62'
+]
+
+Top 10 Most Purchased Products:
+[
+  'Combination Pliers\t23',
+  'Measuring Tape\t18',
+  'Cordless Drill 24V\t18',
+  'Mini Screwdriver\t18',
+  'Safety Goggles\t17',
+  'Cordless Drill 20V\t17',
+  'Circular Saw\t17',
+  'Protective Gloves\t17',
+  'Claw Hammer with Shock Reduction Grip\t17',
+  'Angled Spanner\t16'
+]
+
+Customers By Country:
+[
+  'Austria\t1',
+  'Germany\t1',
+  'United Kingdom\t1',
+  'NL\t6',
+  'MX\t1',
+  'VN\t7',
+  'IN\t1',
+  'AQ\t1',
+  'TR\t18'
+]
+
+Total Sales Per Country:
+[
+  'The Netherlands\t$39871.65',
+  'RS\t$28.30',
+  'Germany\t$14.15',
+  'NL\t$35.50'
+]

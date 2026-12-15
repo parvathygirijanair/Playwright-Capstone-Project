@@ -4,24 +4,20 @@
 node_modules/
 
 # Playwright generated files
-/test-results/
+
 /playwright-report/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
 
 # Allure generated reports
-/allure-results/
-/allure-report/
 
 # Environment variables and secrets
 .env
 .env.*
-
 # Test credentials
 /test-data/loginCredentials.json
 /test-data/adminCredentials.json
-
 # Operating system files
 .DS_Store
 Thumbs.db

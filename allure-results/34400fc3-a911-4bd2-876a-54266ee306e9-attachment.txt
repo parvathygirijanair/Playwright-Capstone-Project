@@ -1,0 +1,4 @@
+Contact page opened successfully
+Contact form details entered successfully
+Attachment uploaded successfully
+Contact form submitted successfully

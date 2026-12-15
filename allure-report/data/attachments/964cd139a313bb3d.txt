@@ -1,0 +1,4 @@
+Bolt Cutters added to cart
+Product Name: Bolt Cutters 
+Product Quantity: 2
+Cart verification completed successfully
