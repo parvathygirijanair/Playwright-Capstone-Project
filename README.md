@@ -1,5 +1,9 @@
 # Practice Software Testing – Playwright Automation Framework
 
+## GitHub Repository
+**Repository URL:** https://github.com/parvathygirijanair/Playwright-Capstone-Project
+
+
 ## Project Overview
 
 This project is an end-to-end UI automation framework developed using Playwright with JavaScript and the Page Object Model (POM) design pattern.
@@ -32,9 +36,12 @@ CapstonePoject/
 ├── test-data/
 ├── tests/
 ├── utils/
+├── allure-report/
+├── allure-results/
 │
 ├── .env.example
 ├── .gitignore
+├── README.md
 ├── package.json
 ├── package-lock.json
 └── playwright.config.js
@@ -83,7 +90,7 @@ The framework covers the following scenarios:
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITLAB_REPOSITORY_URL>
+git clone https://github.com/parvathygirijanair/Playwright-Capstone-Project.git
 ```
 
 ### 2. Navigate to the project
